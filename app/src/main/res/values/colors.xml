@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Basic colors -->
+    <color name="purple_500">#9C27B0</color>
+    <color name="purple_700">#7B1FA2</color>
+    <color name="purple_200">#E1BEE7</color>
+    <color name="purple_50">#F3E5F5</color>
+    <!-- Primary Palette -->
+    <color name="yellow">#FFCC00</color>
+    <color name="blueDark">#005CA9</color>
+
+    <color name="green">#4CAF50</color>
+    <color name="border_color">#E0E0E0</color>
+
+    <color name="primaryColor">#7E0000</color>
+    <color name="primaryLightColor">#BB86FC</color> <!-- Light variant of primary -->
+    <color name="primaryDarkColor">#3700B3</color>
+    <color name="blue">#2196F3</color>
+    <color name="blue_dark">#1976D2</color>
+    <color name="light_red">#FF5252</color>
+    <color name="light_green">#4CAF50</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="button_color">#2196F3</color>
+    <color name="ripple_color">#B3FFFFFF</color>
+    <color name="gray">#888888</color>
+    <color name="card_bg">#2F1313</color>
+    <color name="input_hint">#888FA2</color>
+    <!-- Secondary Palette -->
+    <color name="secondaryColor">#03DAC5</color>
+    <color name="secondaryDarkColor">#018786</color> <!-- Dark variant of secondary -->
+    <color name="dark_blue">#0D47A1</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="lightGray">#E0E0E0</color> <!-- For background or borders -->
+    <color name="darkGray">#757575</color> <!-- For subtle text or dividers -->
+    <color name="card_background">#F5F5F5</color>
+    <color name="bottom_nav_item_color">#FF000000</color>
+    <!-- Error Colors -->
+    <color name="errorColor">#B00020</color>
+    <color name="errorLightColor">#FF5252</color>
+
+    <!-- Modern Theme Colors -->
+    <color name="primary">#FF5722</color>
+    <color name="primary_dark">#E64A19</color>
+    <color name="primary_light">#FF8A65</color>
+    <color name="secondary">#2196F3</color>
+    <color name="accent">#4CAF50</color>
+    <color name="error">#F44336</color>
+    <color name="warning">#FF9800</color>
+    <color name="success">#4CAF50</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="hint_grey">#9E9E9E</color>
+    <color name="divider">#1E000000</color>
+
+    <!-- Background Colors -->
+    <color name="input_bg">#F5F5F5</color>
+    <color name="warning_bg">#FFF3E0</color>
+    <color name="progress_track">#1AFF5722</color>
+
+    <!-- Gradient Colors -->
+    <color name="primary_gradient_start">#FF5722</color>
+    <color name="primary_gradient_end">#FF8A65</color>
+    <color name="secondary_gradient_start">#2196F3</color>
+    <color name="secondary_gradient_end">#64B5F6</color>
+
+    <!-- Ripple Colors -->
+    <color name="ripple_white">#1AFFFFFF</color>
+    <color name="ripple_primary">#1AFF5722</color>
+
+    <color name="successLightColor">#E8F5E9</color>
+    <color name="failedLightColor">#FFEBEE</color>
+    <color name="pendingLightColor">#FFF8E1</color>
+    <color name="light_blue_bg">#F0F8FF</color>
+    <color name="light_gray">#E0E0E0</color>
+    <color name="dark_gray">#757575</color>
+    <!-- Success Colors -->
+    <color name="successColor">#4CAF50</color>
+    <color name="success_green">#B1E6B4</color>
+    <color name="failed_red">#F4C2BE</color>
+    <color name="pending_yellow">#FFE7AB</color>
+    <!-- Warning Colors -->
+    <color name="warningColor">#FF9800</color>
+    <color name="warningLightColor">#FFB74D</color>
+
+    <!-- Info Colors -->
+    <color name="infoColor">#2196F3</color>
+    <color name="infoLightColor">#64B5F6</color>
+
+    <color name="teal_700">#018786</color>
+
+    <!-- Custom Colors for Button States -->
+    <color name="colorPressed">#FF0000</color> <!-- Red color when pressed -->
+    <color name="colorFocused">#00FF00</color> <!-- Green color when focused -->
+    <color name="colorDefault">#072C47</color> <!-- Default button color -->
+</resources>

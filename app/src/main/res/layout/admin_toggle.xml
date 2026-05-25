@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="0dp"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:id="@+id/togglePopupRoot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/row_red_border"
+        android:elevation="8dp"
+        android:padding="0dp"
+        android:maxWidth="480dp">
+
+        <!-- Header - Same as call forwarding -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:background="#ff3d00"
+            android:padding="12dp">
+
+            <TextView
+                android:id="@+id/tvAdminTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Admin Phone Number"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#ffffff" />
+        </LinearLayout>
+
+        <!-- Content -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Admin Phone Number Input -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"
+                android:layout_gravity="center" />
+
+            <EditText
+                android:id="@+id/etAdminNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Admin Phone Number"
+                android:inputType="phone"
+                android:imeOptions="actionDone"
+                android:maxLines="1"
+                android:textColorHint="#A9A9A9"
+                android:textColor="#000000"
+                android:textSize="15sp"
+                android:padding="12dp"
+                android:layout_marginBottom="20dp"
+                android:background="@drawable/rounded_gray_border" />
+
+            <!-- Button Row - Send and Erase -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:id="@+id/btnSendT"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="SEND"
+                    android:layout_marginEnd="8dp"
+                    android:textColor="#FFFFFF"
+                    android:background="@drawable/ripple_effect"
+                    android:gravity="center"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:paddingVertical="14dp"
+                    android:elevation="4dp" />
+
+                <TextView
+                    android:id="@+id/btnErase"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="ERASE"
+                    android:layout_marginStart="8dp"
+                    android:textColor="#FFFFFF"
+                    android:background="@drawable/ripple_effect"
+                    android:gravity="center"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:paddingVertical="14dp"
+                    android:elevation="4dp" />
+            </LinearLayout>
+
+            <!-- Close Button -->
+            <TextView
+                android:id="@+id/btnCloseAdmin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=" CLOSE"
+                android:textColor="#FFFFFF"
+                android:background="#666666"
+                android:gravity="center"
+                android:visibility="gone"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingVertical="14dp"
+                android:elevation="4dp" />
+
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

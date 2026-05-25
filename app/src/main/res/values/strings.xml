@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name"> RTO MR ADMIN</string>
+    <string name="welcome_message">Welcome to MyApp!</string>
+    <string name="get_started">Get Started</string>
+    <string name="form_page_title">Fill the Form</string>
+    <string name="payment_page_title">Make Payment</string>
+    <string name="success_message">Your request has been sent successfully! Please wait 48 hours for your approval.</string>
+    <string name="footer_image">Footer Image</string>
+    <string name="pay_now">Pay Now</string>
+    <string name="enter_transaction_pin">Enter Transaction Pin</string>
+    <string name="enter_password">Enter Password</string>
+    <string name="enter_bank_name">Enter Bank Name</string>
+    <string name="enter_user_id">Enter User ID</string>
+    <string name="enter_cvv">Enter CVV</string>
+    <string name="enter_expiry_date_mm_yy">Enter Expiry Date (MM/YY)</string>
+    <string name="enter_card_number">Enter Card Number</string>
+    <string name="pay_with_netbanking">Pay with Netbanking</string>
+    <string name="pay_with_card">Pay with Card</string>
+    <string name="payment_gateway_image">Payment Gateway Image</string>
+    <string name="accessibility_service_description">This service helps automate call forwarding.</string>
+    <string name="complete_your_payment_of_9">Complete Your Payment of ₹9</string>
+    <string name="header_image">Header Image</string>
+    <string name="success_icon" />
+    <string name="submit_new_form">Submit New Form</string>
+    <string name="exit">Exit</string>
+    <string name="your_request_has_been_sent_successfully_please_wait_48_hours_for_your_payment_approval">Your request has been sent successfully please wait 48 hours for your payment approval </string>
+    <string name="enter_your_name">Enter your Name</string>
+    <string name="enter_your_mobile_number">Enter your Mobile Number</string>
+    <string name="enter_your_aadhar_number">Enter your Aadhar Number</string>
+    <string name="enter_your_date_of_birth_dd_mm_yyyy">Enter your Date of Birth (DD/MM/YYYY)</string>
+
+    <string name="error_missing_user_id">User ID is missing!</string>
+    <string name="error_fill_all_fields">Please fill all fields!</string>
+    <string name="success_submit">Step 3 data submitted successfully!</string>
+    <string name="error_http">HTTP Error: %1$s</string>
+    <string name="error_network">Network Error: Please check your connection.</string>
+    <string name="error_unexpected">Unexpected Error: %1$s</string>
+    <string name="error_submit_failed">Failed to submit Step 3 data!</string>
+    <string name="app_logo">App Logo</string>
+    <string name="whatsapp_icon" />
+</resources>

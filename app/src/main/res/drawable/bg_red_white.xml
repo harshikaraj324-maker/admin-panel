@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Soft white base -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFFFF"/>
+        </shape>
+    </item>
+
+    <!-- Diagonal red gradient overlay -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#0DD61F2C"
+                android:centerColor="#19D61F2C"
+                android:endColor="#33D61F2C"
+                android:angle="315" />
+        </shape>
+    </item>
+</layer-list>

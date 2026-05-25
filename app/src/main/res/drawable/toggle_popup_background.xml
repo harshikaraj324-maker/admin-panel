@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- White background -->
+    <solid android:color="#FFFFFF" />
+
+    <!-- Red stroke border (use your preferred red color) -->
+    <stroke
+        android:width="2dp"
+        android:color="#000000" />
+
+    <!-- Slight rounding for corners -->
+    <corners android:radius="8dp" />
+
+    <!-- Some padding so content isn't flush against the border -->
+    <padding
+        android:left="12dp"
+        android:top="12dp"
+        android:right="12dp"
+        android:bottom="12dp" />
+</shape>

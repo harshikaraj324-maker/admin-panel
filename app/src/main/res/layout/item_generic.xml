@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="10dp"
+    android:layout_marginVertical="6dp"
+    android:orientation="vertical"
+    android:background="@drawable/item_card_bg"
+    android:elevation="4dp"
+    android:padding="12dp">
+
+    <!-- ================= COLLECTION CHIP ================= -->
+    <TextView
+        android:id="@+id/tvCollection"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="collection_name"
+        android:textColor="#0A7D55"
+        android:textStyle="bold"
+        android:textSize="12sp"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="4dp"
+        android:background="@drawable/collection_chip_bg" />
+
+    <!-- Space -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="8dp" />
+
+    <!-- ================= DATA TEXT ================= -->
+    <TextView
+        android:id="@+id/tvData"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="User data will appear here"
+        android:textColor="#2E2E2E"
+        android:textSize="13sp"
+        android:lineSpacingExtra="5dp"
+        android:textIsSelectable="true" />
+
+</LinearLayout>
